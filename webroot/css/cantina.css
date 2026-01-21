@@ -1,0 +1,326 @@
+/* ===========================
+   PALETA CANTINA ELEGANTE
+   =========================== */
+
+:root {
+    --negroCantina: #0D0D0D;
+    --oroViejo: #C9A227;
+    --verdeAgave: #1F6F5F;
+    --rojoChile: #A63A3A;
+    --hueso: #F2E9D8;
+
+    --font-titulo: 'Cinzel', serif;
+    --font-cuerpo: 'Inter', sans-serif;
+}
+
+/* ===========================
+   ESTILOS GENERALES
+   =========================== */
+
+body {
+    background: var(--negroCantina);
+    color: var(--hueso);
+    font-family: var(--font-cuerpo);
+    margin: 0;
+}
+
+a {
+    color: var(--oroViejo);
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+a:hover {
+    color: var(--hueso);
+}
+
+/* ===========================
+   NAV SUPERIOR
+   =========================== */
+
+.top-nav {
+    background: var(--negroCantina);
+    border-bottom: 2px solid var(--oroViejo);
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.top-nav-title a {
+    font-family: var(--font-titulo);
+    font-size: 28px;
+    color: var(--oroViejo);
+}
+
+.top-nav-links a {
+    margin-left: 15px;
+    font-size: 18px;
+}
+
+/* ===========================
+   SIDEBAR
+   =========================== */
+
+.side-nav {
+    width: 240px;
+    min-height: 100vh;
+    background: var(--negroCantina);
+    border-right: 2px solid var(--oroViejo);
+    padding: 25px;
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+.side-nav .heading {
+    font-family: var(--font-titulo);
+    font-size: 22px;
+    color: var(--oroViejo);
+    margin-bottom: 20px;
+}
+
+.side-nav-links li {
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+/* ===========================
+   TABLAS
+   =========================== */
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: #111;
+    border: 1px solid var(--oroViejo);
+}
+
+.table th {
+    background: var(--verdeAgave);
+    color: var(--hueso);
+    padding: 12px;
+    font-family: var(--font-titulo);
+    font-size: 18px;
+}
+
+.table td {
+    padding: 12px;
+    border-bottom: 1px solid #333;
+}
+
+.table tr:nth-child(even) {
+    background: #1a1a1a;
+}
+
+.table tr:hover {
+    background: #222;
+}
+
+/* Centrar contenido dentro de las celdas */
+.table td,
+.table th {
+    text-align: center;
+    vertical-align: middle;
+}
+
+.reserved-tag {
+    display: inline-block;
+    background: var(--rojoChile);
+    color: white;
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-size: 14px;
+    text-align: center;
+    border: 1px solid #8a2f2f;
+}
+
+
+/* ===========================
+   FORMULARIOS
+   =========================== */
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="date"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    background: #1a1a1a;
+    border: 1px solid var(--oroViejo);
+    border-radius: 6px;
+    color: var(--hueso);
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: var(--verdeAgave);
+    box-shadow: 0 0 5px var(--verdeAgave);
+}
+
+label {
+    font-weight: 600;
+    margin-bottom: 5px;
+    display: block;
+    color: var(--oroViejo);
+    font-family: var(--font-titulo);
+}
+
+/* ===========================
+   ALERTAS
+   =========================== */
+
+.flash {
+    padding: 15px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+.flash-success {
+    background: var(--verdeAgave);
+    color: white;
+}
+
+.flash-error {
+    background: var(--rojoChile);
+    color: white;
+}
+
+.flash-warning {
+    background: #b8860b;
+    color: black;
+}
+
+
+/* ===========================
+   BOTÓN HAMBURGUESA (MÓVIL)
+   =========================== */
+
+.menu-toggle {
+    display: none;
+    position: fixed;
+    top: 15px;
+    left: 15px;
+    background: var(--oroViejo);
+    color: var(--negroCantina);
+    border: none;
+    padding: 10px 15px;
+    font-size: 22px;
+    border-radius: 5px;
+    z-index: 999;
+}
+
+/* ===========================
+   CONTENIDO PRINCIPAL
+   =========================== */
+
+.main-content {
+    margin-left: 260px;
+    padding: 40px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* ===========================
+   BOTONES
+   =========================== */
+
+.btn {
+    display: inline-block;
+    padding: 10px 18px;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    transition: 0.2s;
+    text-align: center;
+}
+
+.btn-primary {
+    background: var(--oroViejo);
+    color: var(--negroCantina);
+}
+
+.btn-primary:hover {
+    background: var(--hueso);
+}
+
+.btn-danger {
+    background: var(--rojoChile);
+    color: white;
+}
+
+.btn-danger:hover {
+    background: #8a2f2f;
+}
+
+.btn-secondary {
+    background: var(--verdeAgave);
+    color: white;
+}
+
+.btn-secondary:hover {
+    background: #18584c;
+}
+
+/* ===========================
+   TARJETAS
+   =========================== */
+
+.card {
+    background: #111;
+    border: 1px solid var(--oroViejo);
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.4);
+}
+
+.card h3 {
+    font-family: var(--font-titulo);
+    color: var(--oroViejo);
+    margin-bottom: 10px;
+}
+
+.card p {
+    margin-bottom: 8px;
+}
+
+
+
+/* ===========================
+   RESPONSIVE
+   =========================== */
+
+@media (max-width: 900px) {
+    .side-nav {
+        display: none;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .main-content {
+        margin-left: 0;
+    }
+}
+
+
+/* Cuando hay sidebar, el nav debe desplazarse */
+.nav-with-sidebar {
+    margin-left: 280px;
+    /* igual que el ancho del sidebar */
+}
